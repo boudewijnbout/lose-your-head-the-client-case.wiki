@@ -1,0 +1,5 @@
+In de eindmeeting met de opdrachtgever heb ik het door mij gerealiseerde eindproduct laten zien via mijn browser. Mijn opdrachtgever gaf hier direct feedback op. Deze feedback was aardig positief en staat hieronder uitgebreid beschreven.
+
+## Feedback 
+
+Mijn opdrachtgever was naar mijn mening positief verrast met het uiteindelijke eindresultaat van mijn versie van de opdracht. De opdrachtgever zei dat ze het leuk vond om te zien dat iedereen een aparte versie had gemaakt. De opdrachtgever vond mijn versie "strak" ontworpen en vond het gebruik van de `sticky` positie op de detailpagina leuk bedacht. De opdrachtgever gaf aan dat ze het voor de rest lastig vond om feedback te geven en dat ze daar even zelf rustig voor moet gaan zitten, vandaar dat dit de feedback is die ik tot dusver heb ontvangen.
