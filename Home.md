@@ -6,7 +6,7 @@
 * [🔧 Bouwen](https://github.com/boudewijnbout/lose-your-head-the-client-case/wiki/%F0%9F%94%A7-Bouwen)
 * [📤 Integreren](https://github.com/EmonaSantiago/lose-your-head-the-client-case/wiki/%F0%9F%9B%A0-Integreren)
 * [🔬 Testen](https://github.com/EmonaSantiago/lose-your-head-the-client-case/wiki/%F0%9F%94%8C-Testen)
-* [](https://github.com/boudewijnbout/lose-your-head-the-client-case/wiki/%F0%9F%93%84-Eindmeeting-opdrachtgever)
+* [📄 Eindmeeting opdrachtgever](https://github.com/boudewijnbout/lose-your-head-the-client-case/wiki/%F0%9F%93%84-Eindmeeting-opdrachtgever)
 
 🗺 Vind je weg door deze applicatie:
 
